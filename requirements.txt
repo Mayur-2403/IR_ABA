@@ -1,0 +1,8 @@
+flask
+flask-cors
+pandas
+nltk
+scikit-learn
+pdfplumber
+python-docx
+numpy
